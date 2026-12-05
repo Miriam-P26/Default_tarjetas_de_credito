@@ -1,5 +1,8 @@
-Modelo persistido
-Esta carpeta contiene el modelo seleccionado para el proyecto, almacenado utilizando MLflow.
+CONTENIDO:
+
+1-Modelo persistido:
+
+La carpeta modelo_v1 contiene el modelo seleccionado para el proyecto, almacenado utilizando MLflow.
 
 Contenido:
 
