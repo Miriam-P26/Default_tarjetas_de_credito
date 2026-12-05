@@ -1,0 +1,32 @@
+{
+  "version_modelo": "v1",
+  "modelo": "Gradient Boosting (HistGradientBoostingClassifier)",
+  "umbral_decision": 0.29,
+  "variables_sensibles_excluidas": [
+    "sexo",
+    "estado_civil"
+  ],
+  "columnas_entrada": [
+    "limite_credito",
+    "educacion",
+    "edad",
+    "estado_pago_sep",
+    "estado_pago_ago",
+    "estado_pago_jul",
+    "estado_pago_jun",
+    "estado_pago_may",
+    "estado_pago_abr",
+    "factura_sep",
+    "factura_ago",
+    "factura_jul",
+    "factura_jun",
+    "factura_may",
+    "factura_abr",
+    "pago_sep",
+    "pago_ago",
+    "pago_jul",
+    "pago_jun",
+    "pago_may",
+    "pago_abr"
+  ]
+}
