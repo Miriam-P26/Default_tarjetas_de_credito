@@ -9,7 +9,7 @@ Qué hace:
   3. Registra cada uso en una bitácora (bitacora.csv).
   4. Muestra la ficha del modelo (versión, umbral y columnas de entrada).
 """
-
+import sys
 import json
 import time
 from datetime import datetime
@@ -20,8 +20,10 @@ import sklearn
 import streamlit as st
 
 RAIZ = Path(__file__).parent
-RUTA_MODELO = RAIZ / "modelo_v1"
-RUTA_BITACORA = RAIZ / "bitacora.csv"
+sys.path.append(str(RAIZ.parent / "modelo"))
+
+RUTA_MODELO = RAIZ.parent / "modelo" / "modelo_v1"
+
 
 MESES = {
     "sep": "septiembre",
