@@ -23,7 +23,7 @@ RAIZ = Path(__file__).parent
 sys.path.append(str(RAIZ.parent / "modelo"))
 
 RUTA_MODELO = RAIZ.parent / "modelo" / "modelo_v1"
-
+RUTA_BITACORA = RAIZ / "bitacora.csv"
 
 MESES = {
     "sep": "septiembre",
